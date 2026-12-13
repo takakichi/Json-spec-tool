@@ -1,0 +1,4 @@
+{
+  "status": "success",
+  "items": [{"id": 1001, "name": "商品A", "price": 1500}]
+}
